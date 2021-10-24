@@ -7,5 +7,7 @@ For navigation, the wiki index part below can be used.
 * [Effort Table](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/My-Effort-Tracking-Table)
 * [Requirement Elicitation](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Requirements-Elicitation-Page)
 
-
-
+## Software Development Processes
+1. [Project Software Requirements]()
+2. [Scenarios]()
+3. [Mockups]()
