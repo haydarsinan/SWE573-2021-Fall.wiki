@@ -2,7 +2,10 @@ Welcome to the SWE573-2021-Fall wiki!
 
 
 # Wiki Index
- [Research](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Research)
-* [Git](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Research)
-* [Wikidata](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Research)
+* [Git Repository (Code)](https://github.com/haydarsinan/SWE573-2021-Fall)
+* [Research](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Research)
+* [Effort Table](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/My-Effort-Tracking-Table)
+* [Requirement Elicitation](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Requirements-Elicitation-Page)
+
+
 
