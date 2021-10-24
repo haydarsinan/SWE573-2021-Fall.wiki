@@ -1,1 +1,1 @@
-SWE 573 Software Development Practice - Project
+SWE 573 Software Development Practice - Project Wiki Page Created by Haydar Sinan Yıldırım
