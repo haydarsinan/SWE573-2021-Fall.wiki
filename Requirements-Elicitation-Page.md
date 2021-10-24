@@ -24,26 +24,24 @@ Details:
 
 
 ##### 1.1 User Characteristics
-*Main users of the application will be doctors, medical students, professors, academic staff.*
-*They are very familiar (or at least want to be familiar) with Medical Domain.*
+*Main users of the application will be developers, artists, teachers, students, shortly service providers, and buyers.*
+*They are very familiar (or at least want to be familiar) with Marketplace Domain.*
 *However, their technological background varies from person to person.*
 
 ##### 1.2 System's Functionality
-*The project aims to provide a system (application) that concerns extracting information from scientific documents in Medical Domain.*
-*Scientific documents from the PubMed database shall be able to be searched and tagged depending on significant terms such as the amygdala.*
-*Users shall be able to create semantic tags, where articles will be associated with URL from Wikidata.*
+*The project aims to provide a system (application) that concerns service sharing, buying with time currency, and event management.*
 
 ##### 1.3 User Interfaces
-*Interfaces will be built as a web application. Users will face login, search, document detail, and account pages.*
+*Interfaces will be built as a web application. Users will face login, search, service and event details, and account pages.*
 
 ### 2. System Requirements
 
 ##### 2.1 Questions to Understand Requirements Better
-- *What kind of words do you need to search?*
+- *What kind of services do you need to search for?*
 - *Which database will be searched?*
-- *Do you need to add tags for examining scientific documents?*
-- *Which constraints do you have with current examining scientific documents?*
-- *Do you need to find specific words in documents in Medical Domain?*
+- *Do you need to add specific tags for services and events?*
+- *Which constraints do you have with the current platforms?*
+- *Do you need to find specific words or sentences to filter better?*
 - *Why do you need to search more than one word?*
 
 ##### 2.2 Functional Requirements
