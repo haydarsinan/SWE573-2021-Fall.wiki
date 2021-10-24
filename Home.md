@@ -1,5 +1,5 @@
-Welcome to the SWE573-2021-Fall wiki!
-
+Welcome to the SWE573-2021-Fall my personal wiki pages!
+For navigation, the wiki index part below can be used.
 
 # Wiki Index
 * [Git Repository (Code)](https://github.com/haydarsinan/SWE573-2021-Fall)
