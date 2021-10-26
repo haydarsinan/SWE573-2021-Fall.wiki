@@ -119,6 +119,7 @@ Details:
 - *Which constraints do you have with the current platforms?*
 - *Do you need to find specific words or sentences to filter better?*
 - *Why do you need to search more than one word?*
+- *Is there any relationship between events and services?*
 
 ##### 2.2 Functional Requirements
 - *In this app, people can share their abilities, expertise, and any other services.*
