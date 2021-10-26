@@ -21,7 +21,7 @@ Details:
 `- Ayşe is a doctor in American Hospital. He is 35 years old female.`
 `- She is very familiar with high school lectures, her son is 17 years old and needs private lessons for math.`
 `- Her technological background is so strong, likes to do research on electronic sources since her university years.`
-`- She uses very different platforms like conversation with friends, .`
+`- She uses very different platforms like a conversation with friends, .`
 `- She wants to search the term "covid19's effects on the skin". `
 
 `##### 1.2. Preconditions`
@@ -30,69 +30,68 @@ Details:
 
 `##### 1.3. Specific Actions of the Scenario`
 `1. User clicks the text field.`
-`2. User writes keywords "covid-19 and skin".`
+`2. The user writes keywords "math private lessons".`
 `3. User clicks the button "Search".`
 `4. User can see search results displayed.`
 
 `##### 1.4. Acceptance Criteria`
 `1. Search results should be related words searched.`
-`2. Search results should include the tags or words together.`
+`2. Search results should include words together.`
 `3. Search results show details without one more step.`
-`4. Search results should have a link to the articles.`
+`4. Search results should have a link to services provided.`
 
-
-`#### 2. Scenario 2: The User who is a doctor create tags which is a medical term related to a specific word(s) like the left amygdala`
+`#### 2. Scenario 2: The User who is a university student wants to teach to play guitar.`
 
 `##### 2.1. User Characteristics and Persona`
-`- Ayşe is a doctor in American Hospital. He is 35 years old female.`
-`- She is very familiar with Medical Domain, especially in the dermatology field of medicine.`
-`- However, her technological background is so strong, likes to do research on electronic sources since her university years.`
-`- She uses very different electronic sources for his personal development and also to solve rare cases of her patients`
-`- She wants to add the term "covid-19 and skin cancer". `
+`- Selin is an engineering student at Boğaziçi University. She is 19 years old female.`
+`- She is very familiar with the music.`
+`- Besides, her technological background is so strong, likes to do practice about playing guitar.`
+`- She uses different sources for her personal development about playing chess.`
+`- She wants to share her ability to get earn money (time) to get course about how to play chess.". `
 
 `##### 2.2. Preconditions`
 `1. Ayşe has already logged in to the system.`
-`2. Ayşe has already visited the tag management page.`
+`2. Ayşe has already created a service management page.`
 
 `##### 2.3. Specific Actions of the Scenario`
-`1. User clicks the "tag" text field.`
-`2. User writes keywords "covid-19 and skin".`
-`3. User clicks the "wiki data link" text field.`
-`4. User writes keywords "https://www.wikidata.org/wiki/Q97676197".`
-`5. User writes keywords "code of term".`
-`6. User writes keywords "Q97676197".`
-`7. User clicks the button "Add Tag".`
-`8. User can see the new tag in the tag list.`
+`1. User clicks the "service" text field.`
+`2. The user writes keywords "playing guitar".`
+`3. User gives details about her service in the text field.`
+`4. The user writes keywords "value".`
+`5. The user writes keywords "name of the service".`
+`6. The user writes keywords "time slots".`
+`7. User clicks the button "Add Service".`
+`8. User can see the new service in the Services List.`
 
 `##### 2.4. Acceptance Criteria`
-`1. Tags should be unique.`
-`2. Users should be warned if the tag is already written before.`
-`3. Tag list should show also related articles when they are tagged.`
+`1. Services of specific person should be unique.`
+`2. Users should be warned if some text fields are mandatory.`
+`3. Services list should include the new service.`
 
-`#### 3. Scenario 3: The User who is a doctor add semantic tags to articles`
+`#### 3. Scenario 3: The User who is a retired officer adds an event.`
 
 `##### 3.1. User Characteristics and Persona`
-`- Ayşe is a doctor in American Hospital. He is 35 years old female.`
-`- She is very familiar with Medical Domain, especially in the dermatology field of medicine.`
-`- However, her technological background is so strong, likes to do research on electronic sources since her university years.`
-`- She uses very different electronic sources for his personal development and also to solve rare cases of her patients`
-`- She wants to add the term "covid19's effects on the skin" to an article as a tag. `
+`- Ahmet is a retired officer. He is 55 years old male and lives in Alaçatı.`
+`- He is a very social and talented person.`
+`- However, her technological background is not so strong, uses just Facebook and Whatsapp to be social.`
+`- He is searching for more meaningful meetings and events which people share knowledge and skills with each other.`
+`- He wants to add an event about sailing to a social platform to meet people interested in sailing.`
 
 `##### 3.2. Preconditions`
-`1. Ayşe has already logged in to the system.`
-`2. Ayşe has already visited the search page.`
-`3. Ayşe has already found the article and its page that she wants to add tags.`
+`1. Ahmet has already logged in to the system.`
+`2. Ahmet has already visited the event create the page.`
+`3. Ahmet has already found the event idea.`
 
 `##### 3.3. Specific Actions of the Scenario`
-`1. User clicks the "tag" text field.`
-`2. User writes keywords "covid-19 and skin" or select from dropdown.`
-`7. User clicks the button "Add Tag".`
-`8. User can see the new tag in the tag list of the article.`
+`1. User clicks the "event create" button.`
+`1. The user writes the keywords "Sailing meeting in Alaçatı".`
+`1. The user writes the keywords "Location", "Time", "Quota" etc.`
+`1. User clicks the button "Add Event".`
+`1. Users can see the new event in the event list.`
 
 `##### 3.4. Acceptance Criteria`
-`1. Tags of the article should be not repeated.`
-`2. Users should be warned if the tag is already written before.`
-
+`1. Events should be listed and able to be searched.`
+`2. Users should be warned if required text fields are not written.`
 
 
 ## Requirements
@@ -116,7 +115,7 @@ Details:
 ##### 2.1 Questions to Understand Requirements Better
 - *What kind of services do you need to search for?*
 - *Which database will be searched?*
-- *Do you need to add specific tags for services and events?*
+- *Do you need to add specific hashtags or categories for services and events?*
 - *Which constraints do you have with the current platforms?*
 - *Do you need to find specific words or sentences to filter better?*
 - *Why do you need to search more than one word?*
