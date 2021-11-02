@@ -3,9 +3,9 @@
 ## **Week 3:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
-| Scenarios with Mockups | 120 min | Design/Requirements Elicitation |
+| Scenarios with Mockups | 240 min | Design/Requirements Elicitation |
 | Project Requirements Documentation | 30 min | Requirement Elicitation |
-| Prepared Project Requirements Elicitation Questions | 10 min | Requirement Elicitation |
+| Prepared Project Requirements Elicitation Questions | 40 min | Requirement Elicitation |
 
 
 ## **Week 2:**
