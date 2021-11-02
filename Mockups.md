@@ -20,7 +20,7 @@
 
 ![Events](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Events.png)
 
-### 6. Event Details
+### 6. Service Details
 
 ![](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Event%20Details.png)
 
