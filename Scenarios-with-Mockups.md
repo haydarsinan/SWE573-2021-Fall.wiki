@@ -5,7 +5,7 @@
 - She is very familiar with high school lectures, her son is 17 years old and needs private lessons for math.
 - Her technological background is so strong, likes to do research on electronic sources since her university years.
 - She uses very different platforms like a conversation with friends.
-- She wants to search the term "covid19's effects on the skin". 
+- She wants to search the term "Private Math Course". 
 
 ![Register](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Register.png)
 ![Login](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Login.png)
