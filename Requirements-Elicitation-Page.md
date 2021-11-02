@@ -22,7 +22,7 @@ Details:
 - She is very familiar with high school lectures, her son is 17 years old and needs private lessons for math.
 - Her technological background is so strong, likes to do research on electronic sources since her university years.
 - She uses very different platforms like a conversation with friends.
-- She wants to search the term "covid19's effects on the skin". 
+- She wants to search the term "Private Math Course". 
 
 ##### 1.2. Preconditions
 1. Ayşe has already logged in to the system.
