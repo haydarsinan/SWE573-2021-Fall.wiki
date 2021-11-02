@@ -1,17 +1,39 @@
 1. Login Page
 
+![Login](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Login.png)
+
 1. Registration Page
+
+![Register](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Register.png)
 
 1. Service Search Page
 
+![Search Page](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Services%20Search.png)
+
+![](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Services%20Search%20Time%20Details.png)
+
 1. Service Search Results
+
+![Search Results](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Service%20Search%20Result.png)
 
 1. Events
 
+![Events](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Events.png)
+
 1. Event Details
+
+![](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Event%20Details.png)
+
+![](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Event%20Details%20Cancel.png)
 
 1. Profile page
 
-1. Create Service
+![Profil Page](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Profile%20Page.png)
 
-1. Create Event
+1. Create a Service
+
+![Create Service](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Create%20a%20Service.png)
+
+1. Create an Event
+
+![Create Event](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Mockups/Create%20an%20Event.png)
