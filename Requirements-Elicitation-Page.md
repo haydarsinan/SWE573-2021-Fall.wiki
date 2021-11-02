@@ -50,8 +50,8 @@ Details:
 - She wants to share her ability to get earn money (time) to get course about how to play chess.". 
 
 ##### 2.2. Preconditions
-1. Ayşe has already logged in to the system.
-2. Ayşe has already created a service management page.
+1. Selin has already logged in to the system.
+2. Selin has already created a service management page.
 
 ##### 2.3. Specific Actions of the Scenario
 1. User clicks the "service" text field.
