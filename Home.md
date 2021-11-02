@@ -22,6 +22,6 @@ For navigation, the wiki index part below can be used.
 * [Requirement Elicitation](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Requirements-Elicitation-Page)
 
 ## Software Development Processes
-1. [Project Software Requirements]()
-2. [Scenarios]()
-3. [Mockups]()
+1. [Project Software Requirements](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Requirements-Elicitation-Page)
+2. [Scenarios](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Requirements-Elicitation-Page)
+3. [Mockups](https://github.com/haydarsinan/SWE573-2021-Fall/wiki/Mockups-and-Scenarios)
