@@ -1,5 +1,15 @@
 # Weekly Effort Tracking Tables
 
+## **Week 4:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Sequence Diagrams | 120 min | Software Design |
+| Class Diagram | 90 min | Software Design |
+| Use Case Diagram | 60 min | Software Design |
+| Scenarios with Mockups | 60 min | Design/Requirements Elicitation |
+| Project Requirements Documentation | 45 min | Requirement Elicitation |
+| Prepared Project Requirements Elicitation Questions | 20 min | Requirement Elicitation |
+
 ## **Week 3:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
