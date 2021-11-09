@@ -4,9 +4,7 @@
 
 ## Class Diagram
 ## High-Level Class Diagram (Includes Whole System)
+## High-Level Class Diagram (Includes Whole System)
 
-```mermaid
-  
-            
-```
+
 ## Sequence Diagram
