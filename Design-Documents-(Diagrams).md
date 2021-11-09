@@ -8,14 +8,18 @@
 
 ```mermaid
 classDiagram
-    Tag <|-- Article
-    User *-- Tag
-    Article *-- Annotation :Annotation Add
-    Article *-- Author :has
-    Article *-- Keyword :has
+    User *-- Event:Create
+    User *-- Event:Attend
+    User *-- Service:Offer
     User *-- Activity
     User *-- SearchQuery
-    Annotation <|-- AnnotationTarget
+    User *-- RequestHistory
+    User *-- OfferHistory
+    User *-- EventCreateHistory
+    User *-- EventAttendHistory
+    User *-- Service:Request
+    User *-- Feedback
+    ServiceProcesses *-- Service
     User : +int id
     User : +String userName
     User : +String email
@@ -25,68 +29,53 @@ classDiagram
     User : +String gender
     User : +String password
     User : +bool adminStatus
+    User : +int timeCredit
     User: +create()
     User: +login()
     User: +logout()
-    class Article{
+    class Service{
         +int id
         +String title
-        +String abstract
-        +int pubMedID
-        +bool annotated
-        +dateFormat publishDate
+        +String details
+        +int capacity
+        +String location
+        +dateFormat requestDeadline
+        +dateFormat offerTime
         +create()
         +update()
-        +tag()
-        +annotate()
+        +apply()
+        +approve()
+        +decline()
     }
-    class Tag{
+    class Event{
         +int id
-        +String text
-        +String wikiData Link
+        +String title
+        +String details
+        +int capacity
+        +String location
+        +dateFormat requestDeadline
+        +dateFormat offerTime
         +create()
-        +delete()
         +update()
+        +apply()
+        +approve()
+        +decline()
     }
-    class Annotation{
+    class Feedback{
         +int id
-        +String targetText
-        +String annotateText
-        +String annotateTag
-        +String contributers
-        +int numberOfUPVotes
-        +int numberOfDOWNVotes
+        +String contributer
+        +int score
         +create()
         +edit()
         +delete()
-        +thumbsup()
-        +thumbsdown()
-    }
-    class AnnotationTarget{
-        +int id
-        +String targetText
-        +create()
-        +edit()
-        +show()
-        +delete()
-    }
-    class Author{
-        +int id
-        +String name
-        +String surname
-        +create()
-    }
-    class Keyword{
-        +int id
-        +String name
-        +create()
+        +score()
     }
     class Activity{
         +int id
         +String kind
         +String userName
-        +String articleName
-        +String tagName
+        +String serviceName
+        +String eventName
         +dateFormat activityDate
         +create()
         +delete()
@@ -94,13 +83,17 @@ classDiagram
     class SearchQuery{
         +int id
         +String searchText
-        +String dateFrom
-        +String dateTo
-        +String keyword
+        +String filters
+        +String orderBy
         +create()
         +update()
     }
-            
+    class RequestHistory{
+        +int id
+        +String requestedService
+        +create()
+        +update()
+    }
             
 ```
 
