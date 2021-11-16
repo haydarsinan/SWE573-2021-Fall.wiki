@@ -6,9 +6,7 @@
 
 ## High-Level Class Diagram (Includes Whole System)
 
-[Class Diagram File](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/mermaid-diagram-20211116172627.svg)
-
-![Class Diagram](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/mermaid-diagram-20211116172627.svg)
+![Class Diagram](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/Class%20Diagram%20ServicePool.png)
 
 Mermaid Codes for Class Diagram
 ```mermaid
