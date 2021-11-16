@@ -1,5 +1,15 @@
 # Weekly Effort Tracking Tables
 
+## **Week 5:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Implementation Setup | 90 min | Software Implementation |
+| Sequence Diagrams | 120 min | Software Design |
+| Class Diagram | 30 min | Software Design |
+| Scenarios with Mockups | 60 min | Design/Requirements Elicitation |
+| Project Requirements Documentation | 45 min | Requirement Elicitation |
+| Prepared Project Requirements Elicitation Questions | 20 min | Requirement Elicitation |
+
 ## **Week 4:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
@@ -16,7 +26,6 @@
 | Scenarios with Mockups | 240 min | Design/Requirements Elicitation |
 | Project Requirements Documentation | 30 min | Requirement Elicitation |
 | Prepared Project Requirements Elicitation Questions | 40 min | Requirement Elicitation |
-
 
 ## **Week 2:**
 |  **Task** | **Duration**  |  **Type of Work** |
