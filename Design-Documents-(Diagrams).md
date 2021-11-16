@@ -6,11 +6,17 @@
 
 ## High-Level Class Diagram (Includes Whole System)
 
+[Class Diagram File](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/mermaid-diagram-20211116172627.svg)
+
+![Class Diagram](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/mermaid-diagram-20211116172627.svg)
+
+Mermaid Codes for Class Diagram
 ```mermaid
 classDiagram
-    User *-- Event:Create
-    User *-- Event:Attend
-    User *-- Service:Offer
+    User --|> Event:0..* User Create Event 0..*
+    User --|> Event:0..* User Attend Event 0..*
+    User *--|> Service:0..* User Offer Service 0..*
+    User *--|> Service:0..* User Request Service 0..*
     User *-- Activity
     User *-- SearchQuery
     User *-- RequestHistory
@@ -18,8 +24,8 @@ classDiagram
     User *-- EventCreateHistory
     User *-- EventAttendHistory
     User *-- Service:Request
-    User *-- Feedback
-    ServiceProcesses *-- Service
+    Service *-- Feedback
+    Service *-- ServiceProcesses
     User : +int id
     User : +String userName
     User : +String email
@@ -31,6 +37,7 @@ classDiagram
     User : +bool adminStatus
     User : +int timeCredit
     User: +create()
+    User: +update()
     User: +login()
     User: +logout()
     class Service{
@@ -46,6 +53,7 @@ classDiagram
         +apply()
         +approve()
         +decline()
+        +delete()
     }
     class Event{
         +int id
@@ -60,6 +68,7 @@ classDiagram
         +apply()
         +approve()
         +decline()
+        +delete()
     }
     class Feedback{
         +int id
@@ -91,6 +100,37 @@ classDiagram
     class RequestHistory{
         +int id
         +String requestedService
+        +create()
+        +update()
+    }
+    class OfferHistory{
+        +int id
+        +String offer
+        +create()
+        +update()
+    }
+    class EventCreateHistory{
+        +int id
+        +String createdEvent
+        +create()
+        +update()
+    }
+    class EventCreateHistory{
+        +int id
+        +String createdEvent
+        +create()
+        +update()
+    }
+    class EventAttendHistory{
+        +int id
+        +String attendedEvent
+        +create()
+        +update()
+    }
+    class ServiceProcesses{
+        +int id
+        +String serviceID
+        +String process
         +create()
         +update()
     }
