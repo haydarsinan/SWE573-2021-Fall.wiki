@@ -133,6 +133,7 @@ Details:
 - *People can add others as a friend.*
 - *The users shall be able to see search and activity history.*
 - *In the platform services can be searched with specific filters like title or cost.*
+- *In the platform services can be searched using GEOLOCATION to order by location in terms of distance to user.*
 - *People who demand a service shall send a request to get a service.*
 - *People who give services can admit requests.*
 - *At the end of the service transfer, hours spent during the service shall be given as credit to the service provider.*
