@@ -1,4 +1,4 @@
-# Requirements Elicitation Page, [Project Related](https://github.com/haydarsinan/SWE573-2021-Fall/projects/1)
+# Requirements Elicitation Page, [For That Project](https://github.com/haydarsinan/SWE573-2021-Fall/projects/1)
 
 ## General Information about Project Scope
 
