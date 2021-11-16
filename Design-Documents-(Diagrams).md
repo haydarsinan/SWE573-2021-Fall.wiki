@@ -141,3 +141,5 @@ classDiagram
 ![SearchSequenceD](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/SearchSequenceDiagram.svg)
 
 ![CreateServiceSequenceD](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/CreateServiceSequenceDiagram.drawio.svg)
+
+![RequestServiceSequenceD](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/RequestServiceSequenceDiagram.svg)
