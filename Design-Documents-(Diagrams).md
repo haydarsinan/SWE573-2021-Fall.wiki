@@ -4,7 +4,7 @@
 
 ## Class Diagram
 
-## High-Level Class Diagram (Includes Whole System)
+#### High-Level Class Diagram (Includes Whole System)
 
 ![Class Diagram](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/Class%20Diagram%20ServicePool.png)
 
@@ -136,4 +136,8 @@ classDiagram
 ```
 
 
-## Sequence Diagram
+## Sequence Diagrams
+
+![SearchSequenceD](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/SearchSequenceDiagram.svg)
+
+![CreateServiceSequenceD](https://github.com/haydarsinan/SWE573-2021-Fall/blob/main/Service%20Sharing%20App%20Design%20Files/CreateServiceSequenceDiagram.drawio.svg)
