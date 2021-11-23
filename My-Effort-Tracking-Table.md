@@ -1,5 +1,14 @@
 # Weekly Effort Tracking Tables
 
+## **Week 6:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Implementation of Models| 60 min | Software Implementation |
+| Implementation of Login| 120 min | Software Implementation |
+| Implementation of Event/Service Views | 90 min | Software Implementation |
+| Implementation Setup | 90 min | Software Implementation |
+| GitLab Mirroring for CI/CD Pipelines | 60 min | Deployment |
+
 ## **Week 5:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
