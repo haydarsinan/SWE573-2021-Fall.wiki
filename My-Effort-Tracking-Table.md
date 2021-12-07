@@ -1,5 +1,14 @@
 # Weekly Effort Tracking Tables
 
+## **Week 8:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Deployment Processes | 300 min | Deployment |
+| Docker Setups for Deployment | 30 min | Software Implementation |
+| AWS Instance Setup| 120 min | Software Implementation |
+| Implementation of Event/Service Forms | 180 min | Software Implementation |
+| GitLab Mirroring for CI/CD Pipelines | 60 min | Deployment |
+
 ## **Week 7:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
