@@ -1,5 +1,12 @@
 # Weekly Effort Tracking Tables
 
+## **Week 9:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Deployment Processes Heroku | 90 min | Deployment |
+| Docker Setups for Deployment | 30 min | Software Implementation |
+| Implementation of Event/Service Details and Linking | 180 min | Software Implementation |
+
 ## **Week 8:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
