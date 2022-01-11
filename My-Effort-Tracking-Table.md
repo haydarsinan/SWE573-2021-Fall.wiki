@@ -1,5 +1,23 @@
 # Weekly Effort Tracking Tables
 
+## **Week 13:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Search Event and Service | 240 min | Development |
+| Implementation of Event/Service Credit and Status System | 1200 min | Software Implementation |
+
+## **Week 12:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Applying Application Management | 900 min | Development |
+| Implementation of Event/Service Details and Linking to Profile | 180 min | Software Implementation |
+
+## **Week 11:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Applying Profile Page | 360 min | Development |
+| Implementation of Event/Service Details and Linking | 180 min | Software Implementation |
+
 ## **Week 10:**
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
